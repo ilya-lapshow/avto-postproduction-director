@@ -1,7 +1,7 @@
 {
   "id": "AS45-2FB10B954CB6DA24B94F",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Режиссёр постпродакшена",
   "agent": "avto-postproduction-director",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "4d61c7289de982324ba00b642f1603f2a06716b133d550a88122092a8c939bec"
+  "licensee": "public",
+  "terms_sha256": "fb4e04c3f7cb90fc4ad3b702884b5545e6cbf2623a3d3f54ae9a4bf79411e934",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
